@@ -1,16 +1,35 @@
-## Hi there 👋
+# Bonjour, je suis Cyr Steven Tchicaya 👋
 
-<!--
-**cyr-tchicaya/Cyr-Tchicaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en **BTS SIO option SISR** (Solutions d'Infrastructure, Systèmes et Réseaux) en Île-de-France.
+Je m'intéresse à l'administration des **systèmes**, des **réseaux** et à la **cybersécurité**.
 
-Here are some ideas to get you started:
+🎯 **Je recherche une alternance** pour une licence professionnelle réseaux à la rentrée 2027.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Compétences
+
+| Domaine | Technologies |
+| --- | --- |
+| **Systèmes** | Linux (Debian), Windows Server, Active Directory, GPO |
+| **Réseaux** | Routage statique et OSPF, DHCP, DNS (Bind9), VLAN, Cisco Packet Tracer |
+| **Virtualisation** | Proxmox VE, conteneurs LXC, Docker |
+| **Sécurité** | Fail2Ban, SSH (authentification par clés), pare-feu, analyse de vulnérabilités |
+| **Supervision** | Zabbix |
+
+## 📂 Mes travaux
+
+➡️ [**tp-bts-sio-sisr**](https://github.com/cyr-tchicaya/tp-bts-sio-sisr) : mes TP du BTS, avec objectifs, étapes, commandes et ce que j'en ai retenu (Docker, Active Directory, DNS, Fail2Ban, OSPF, Zabbix, LDAP).
+
+## 🔎 Veille technologique
+
+Mon sujet de veille : **la sécurisation de SSH** (attaques par force brute, Fail2Ban, authentification par clés).
+
+## 🎓 Certifications
+
+- Cisco Networking Academy
+- Pix
+
+---
+
+📫 Pour me contacter : via mon profil LinkedIn ou mon portfolio (liens à venir).
