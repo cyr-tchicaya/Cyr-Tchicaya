@@ -25,6 +25,8 @@ Je m'intéresse à l'administration des **systèmes**, des **réseaux** et à la
 
 Mon sujet de veille : **la sécurisation de SSH** (attaques par force brute, Fail2Ban, authentification par clés).
 
+➡️ Ma veille organisée sur [**Pearltrees**](https://www.pearltrees.com/cir123)
+
 ## 🎓 Certifications
 
 - Cisco Networking Academy
