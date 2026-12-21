@@ -34,4 +34,4 @@ Mon sujet de veille : **la sécurisation de SSH** (attaques par force brute, Fai
 
 ---
 
-📫 Pour me contacter : via mon profil LinkedIn ou mon portfolio (liens à venir).
+📫 Pour me contacter : [**LinkedIn**](https://www.linkedin.com/in/cyr-steven-tchicaya/)
